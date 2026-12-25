@@ -61,3 +61,9 @@ m = O(n), поэтому базовая сложность была бы O(n²),
 2. Скопируй JAR в `heroes/jars/`
 3. Запусти игру: `java -jar "Heroes Battle-1.0.0.jar"`
 
+## Внешние библиотеки
+Библиотека `heroes_task_lib` (классы Unit, Army, Program, Edge и интерфейсы)
+уже лежит в репозитории: `libs/heroes_task_lib-1.0-SNAPSHOT.jar`.
+Подключение в IntelliJ IDEA:
+File → Project Structure → Modules → Dependencies → «+» → JARs or Directories…
+→ выбрать `libs/heroes_task_lib-1.0-SNAPSHOT.jar` → Apply.
